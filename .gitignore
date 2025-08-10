@@ -1,0 +1,74 @@
+# Dependencies
+Backend/node_modules/
+Frontend/node_modules/
+
+# Environment variables
+Backend/.env
+Frontend/.env
+Backend/.env.local
+Frontend/.env.local
+Backend/.env.development.local
+Frontend/.env.development.local
+Backend/.env.test.local
+Frontend/.env.test.local
+Backend/.env.production.local
+Frontend/.env.production.local
+
+# Debug logs
+Backend/npm-debug.log*
+Frontend/npm-debug.log*
+Backend/yarn-debug.log*
+Frontend/yarn-debug.log*
+Backend/yarn-error.log*
+Frontend/yarn-error.log*
+
+# Production build
+Frontend/dist/
+Frontend/build/
+
+# Cache directories
+Frontend/.cache/
+Backend/.cache/
+.cache/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Logs
+logs
+*.log
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# Redis dump file
+Backend/*.rdb
+
+# Temporary files
+*.tmp
+*.temp
+.temp/

@@ -1,0 +1,74 @@
+/* Layout */
+.verify-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to bottom right, #f0f9ff, #e0f2fe);
+    padding: 1rem;
+}
+
+/* Card wrapper */
+.verify-card {
+    max-width: 420px;
+    width: 100%;
+}
+
+/* Form */
+.verify-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    margin-top: 1rem;
+}
+
+/* Error message */
+.verify-error {
+    color: #dc2626;
+    font-size: 0.875rem;
+    margin-top: -0.5rem;
+    text-align: left;
+}
+
+/* Submit button style (optional) */
+.verify-button {
+    width: 100%;
+    margin-top: 0.5rem;
+}
+
+/* Resend */
+.verify-resend {
+    margin-top: 1rem;
+    text-align: center;
+    font-size: 0.875rem;
+    color: #475569;
+}
+
+.resend-link {
+    background: none;
+    border: none;
+    color: #2563eb;
+    font-weight: 500;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.resend-link:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .verify-card {
+        padding: 1rem;
+    }
+
+    .verify-button {
+        font-size: 0.95rem;
+    }
+
+    .verify-form {
+        gap: 1rem;
+    }
+}

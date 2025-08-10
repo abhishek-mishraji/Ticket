@@ -1,0 +1,131 @@
+.ticketlist-container {
+    min-height: 100vh;
+    background-color: #f9fafb;
+    padding: 2rem 1rem;
+}
+
+.ticketlist-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.ticketlist-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.ticketlist-header h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #111827;
+}
+
+.add-button {
+    background-color: #2563eb;
+    color: white;
+}
+
+.add-button:hover {
+    background-color: #1d4ed8;
+}
+
+.ticketlist-error,
+.ticketlist-empty {
+    text-align: center;
+    font-size: 1rem;
+    color: #dc2626;
+}
+
+.ticketlist-grid {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+}
+
+.ticket-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.ticket-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.ticket-content {
+    padding: 1rem;
+}
+
+.ticket-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.ticket-header h3 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.ticket-number {
+    font-size: 0.875rem;
+    color: #6b7280;
+}
+
+.ticket-price {
+    font-weight: bold;
+    color: #2563eb;
+    font-size: 1.125rem;
+}
+
+.ticket-info,
+.ticket-extra {
+    margin-top: 1rem;
+    font-size: 0.875rem;
+    color: #374151;
+    display: grid;
+    gap: 0.25rem;
+}
+
+.ticket-note {
+    margin-top: 0.5rem;
+    color: #475569;
+    font-style: italic;
+}
+
+.view-button {
+    margin-top: 1rem;
+    width: 100%;
+    background-color: #2563eb;
+    color: white;
+}
+
+.view-button:hover {
+    background-color: #1d4ed8;
+}
+
+.ticketlist-loading {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f1f5f9;
+    font-size: 1.25rem;
+    color: #6b7280;
+}
+
+/* Responsive Typography */
+@media (max-width: 640px) {
+    .ticketlist-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .ticket-price {
+        font-size: 1rem;
+    }
+}
